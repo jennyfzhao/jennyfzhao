@@ -20,6 +20,13 @@ I use **Python, R, and Nextflow** to analyze sequencing data, build workflows, a
 
 I enjoy working across disciplines, learning new methods, and connecting computational results with biological questions.
 
-## 
+## Interests
+
+I'm interested in exploring how computational methods can help explain disease biology and support therapeutic development, particularly through
+
+- Translational bioinformatics and drug discovery.
+- Genomics and gene regulation in disease.
+- Multi-omics and single-cell analysis.
+- Machine learning for biological and biomedical data.
 
 [LinkedIn](https://www.linkedin.com/in/jennyfzhao/) · [Résumé](https://github.com/jennyfzhao/jennyfzhao/blob/main/zhaojenny_dec26_resume.pdf)
