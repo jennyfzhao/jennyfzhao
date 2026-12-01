@@ -1,4 +1,4 @@
-# Hi, I'm Jenny Zhao
+# Hi! I'm Jenny Zhao
 
 I'm a Bioinformatics M.Sc. student at **Boston University**, expecting to graduate in **August 2027**, with a B.Sc. in Biology and a concentration in Bioinformatics from Boston College.
 
@@ -19,5 +19,7 @@ I use **Python, R, and Nextflow** to analyze sequencing data, build workflows, a
 - **Research background** — Clinical-data analysis at the University of Rochester Medical Center and experimental research at the Laboratory for Laser Energetics, including optical-coating work contributing to a co-authored publication.
 
 I enjoy working across disciplines, learning new methods, and connecting computational results with biological questions.
+
+## 
 
 [LinkedIn](https://www.linkedin.com/in/jennyfzhao/) · [Résumé](https://github.com/jennyfzhao/jennyfzhao/blob/main/zhaojenny_dec26_resume.pdf)
