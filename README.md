@@ -8,6 +8,8 @@ I use **Python, R, and Nextflow** to analyze sequencing data, build reproducible
 
 ## Selected projects
 
+- **[2D / 2.5D CT lung nodule detection](https://github.com/jennyfzhao/lung-nodule-detection-2d-25d)** — Compared YOLOv8n models using patient-level splits, grouped-lesion evaluation, and a frozen independent test; built an [interactive research demo](https://jennyfzhao-lung-nodule-detection.streamlit.app/) with actual archived predictions and evaluation results.
+
 - **[Hippocampus single-cell RNA-seq](https://github.com/jennyfzhao/hippocampus-scrna-seq-seurat)** — Evaluated how QC thresholds and Harmony integration affect cell populations using Seurat and SingleR, with documented analysis decisions.
 
 - **[TYK2 loss and pancreatic endocrine development](https://github.com/jennyfzhao/project-2-rnaseq)** — Built a Nextflow RNA-seq workflow using STAR, DESeq2, and fgsea. Developed interpretations through **blind analysis followed by informed analysis** using the original study.
