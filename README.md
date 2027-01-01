@@ -1,4 +1,4 @@
-# Hi, I'm Jenny
+# Hi, I'm Jenny!
 
 **Bioinformatics M.Sc. @ Boston University (Aug 2027)** · B.Sc. Biology (Bioinformatics), Boston College · Boston, MA
 
