@@ -11,7 +11,7 @@ I turn sequencing and clinical data into biological answers. I use Python, R, an
 
 ---
 
-## ⭐ Featured work
+## Featured work
 
 | Project | The question | What I found / built | Stack |
 |---|---|---|---|
