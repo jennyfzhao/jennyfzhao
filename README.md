@@ -7,7 +7,7 @@ I turn sequencing and clinical data into biological answers. I use Python, R, an
 > **Looking for a summer 2027 bioinformatics / computational biology internship in biotech or pharma.**
 > Areas of interest: oncology, drug response, single-cell and multi-omics.
 
-[LinkedIn](https://www.linkedin.com/in/jennyfzhao/) · [Résumé (PDF)](https://github.com/jennyfzhao/jennyfzhao/blob/main/zhaojenny_dec26_resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/jennyfzhao/)
 
 ---
 
